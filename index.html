@@ -76,7 +76,7 @@
             <li class="now" style="--r:5"><span class="t-when">2026.01 ~</span><span class="t-what"><a href="#case-security">신규 보안 솔루션 개발</a></span><span class="t-role">풀스택 개발자</span></li>
             <li style="--r:4"><span class="t-when">2025.11 ~ 2025.12</span><span class="t-what"><a href="#others">서명·문서·메일 기능 개발</a></span><span class="t-role">풀스택 개발자</span></li>
             <li style="--r:3"><span class="t-when">2025.04, 2025.08</span><span class="t-what"><a href="#case-llm">LLM 채팅 서비스 개인정보 검사·스트리밍 처리 개발</a></span><span class="t-role">백엔드 개발자</span></li>
-            <li style="--r:2"><span class="t-when">2024.11 ~ 2026.01</span><span class="t-what"><a href="#case-crawler">웹 크롤링 솔루션 고도화·유지보수</a></span><span class="t-role">크롤러 개발자</span></li>
+            <li style="--r:2"><span class="t-when">2024.11 ~ 2026.01</span><span class="t-what"><a href="#case-crawler">웹 크롤링 솔루션 고도화·유지보수</a></span><span class="t-role">백엔드 개발자</span></li>
             <li style="--r:1"><span class="t-when">2024.10 ~</span><span class="t-what"><a href="#case-cicd">사내 배포 자동화</a></span><span class="t-role">CI/CD 담당</span></li>
             <li style="--r:0"><span class="t-when">2024.08 ~ 2024.09</span><span class="t-what"><a href="#others">제품 성능 테스트</a></span><span class="t-role"></span></li>
           </ol>
@@ -100,7 +100,7 @@
           <div class="cases">
 
           <article class="case" id="case-security">
-            <p class="case-lead"><strong>신규 보안 솔루션의 DB·백엔드·Gateway를 처음부터 설계·개발</strong><span class="how">정책 해시·SSE 변경 알림, Gateway JWT 인증, 보안 이력·통계 API</span></p>
+            <p class="case-lead"><strong>신규 보안 솔루션의 DB·백엔드·Gateway를 처음부터 설계·개발</strong><span class="how">변경 시에만 SSE로 정책 알림, Gateway JWT 인증, 보안 이력·통계 API</span></p>
             <div class="case-head">
               <h3>신규 보안 솔루션 개발</h3>
               <p class="case-meta">2026.01 ~<span class="sep" aria-hidden="true"></span>풀스택 개발자</p>
@@ -132,15 +132,15 @@
           </article>
 
           <article class="case" id="case-crawler">
-            <p class="case-lead"><strong>웹 크롤러의 Chromium 미종료 문제 해결</strong><span class="how">종료되지 않던 프로세스 문제 수정, 별도로 DB 연결 감시·SQL 개선</span></p>
+            <p class="case-lead"><strong>납품된 웹 크롤링 솔루션의 기능 고도화와 운영 문제 해결</strong><span class="how">고객 요청 기능 변경·동적 페이지 수집 개선, Chromium 미종료 수정, DB 연결 감시</span></p>
             <div class="case-head">
               <h3>웹 크롤링 기반 개인정보 탐지 솔루션 고도화·문제 해결</h3>
-              <p class="case-meta">2024.11 ~ 2026.01<span class="sep" aria-hidden="true"></span>크롤러 개발자</p>
+              <p class="case-meta">2024.11 ~ 2026.01<span class="sep" aria-hidden="true"></span>백엔드 개발자</p>
             </div>
             <p class="context" data-lit>고객사에 납품된 상용 솔루션의 고도화·유지보수</p>
             <div class="facets">
-              <div class="facet"><h4>상황</h4><p>고객사가 제기한 처리 속도·서버 메모리 문제의 원인 조사를 맡았습니다.</p></div>
-              <div class="facet key"><h4>한 일</h4><p>조사 중 종료되지 않고 남는 Chromium 프로세스를 찾아 수정했습니다. 별도로 DB 연결 감시와 기존 SQL 문제도 개선했습니다.</p></div>
+              <div class="facet"><h4>상황</h4><p>고객사에 납품된 솔루션의 고도화·유지보수를 맡아, 고객 요구사항과 운영 오류에 대응했습니다.</p></div>
+              <div class="facet key"><h4>한 일</h4><p>고객 요청에 따른 기능 변경과 동적 페이지 수집 처리를 개선했습니다. 처리 속도·서버 메모리 문제를 조사해 종료되지 않는 Chromium 프로세스를 찾아 수정하고, DB 연결 사용률에 따른 작업 일시정지·재개를 구현했습니다.</p></div>
               <div class="facet"><h4>검증</h4><p>수정 후 Linux 명령으로 잔존 프로세스 소멸 확인</p></div>
             </div>
             <p class="tags"><span>Java</span><span>SQL</span><span>MariaDB</span><span>Selenium·Chromium</span><span>Linux</span></p>
@@ -154,6 +154,7 @@
                     <li><b>브라우저 프로세스 미종료:</b> 담당 엔지니어가 전달한 고객의 처리 속도·서버 메모리 문제를 조사하던 중, 종료되지 않고 남아 있는 Chromium 프로세스를 찾아 수정했습니다.</li>
                     <li><b>DB 연결 감시:</b> 애플리케이션 로그와 웹 요청·응답을 관찰하며 DB 연결·감시 문제를 조사하고 개선했습니다. 구현에는 DB 연결 사용률에 따른 작업 일시정지·재개, 점검 간격과 자원 정리 처리가 포함됩니다.</li>
                     <li><b>SQL 개선:</b> 기존 SQL 쿼리의 문제를 분석·수정해 정상화했습니다.</li>
+                    <li><b>고객 현장 지원:</b> 담당 엔지니어가 해결하지 못한 문제는 직접 고객사 서버실에 들어가 원인을 조사하고 해결했습니다.</li>
                   </ul>
                 </div>
                 <div><h4>검증</h4>
@@ -175,26 +176,25 @@
             </div>
             <p class="context" data-lit>오픈소스 LLM 채팅 서비스(Open WebUI)와 사내 개인정보 검사 API 연동</p>
             <div class="facets">
-              <div class="facet"><h4>상황</h4><p>질문과 AI 응답 모두에 비식별 결과를 표시하기 위해, 오픈소스 채팅 서비스의 처리 흐름에 검사를 연결하는 개발을 맡았습니다.</p></div>
+              <div class="facet"><h4>상황</h4><p>질문과 AI 응답을 각각 비식별화할 수 있도록, 오픈소스 채팅 서비스의 처리 흐름에 사내 검사를 연결하는 개발을 맡았습니다.</p></div>
               <div class="facet key"><h4>한 일</h4><p>기존 코드에서 LLM 요청·응답을 처리하는 지점을 찾아 검사 호출을 넣고, 응답 버퍼·문장 분리·Queue·SSE로 스트리밍 처리를 구현했습니다.</p></div>
-              <div class="facet"><h4>검증</h4><p>질문·AI 응답 양쪽의 비식별 표시를 화면에서 확인(화면 표시 기준)</p></div>
+              <div class="facet"><h4>검증</h4><p>개인정보가 담긴 질문을 입력해 질문·AI 응답 양쪽의 비식별 처리를 화면에서 확인</p></div>
             </div>
             <p class="tags"><span>Python</span><span>Svelte·TypeScript</span><span>WebSocket</span><span>asyncio·Queue</span><span>SSE</span></p>
             <details>
               <summary>자세히 보기</summary>
               <div class="more">
                 <div><h4>시기</h4><p>2025년 4월 집중 개발, 2025년 8월 스트리밍 처리 재개발</p></div>
-                <div><h4>배경</h4><p>오픈소스 LLM 채팅 서비스(Open WebUI)에 사내 개인정보 검사 API를 연결해, 사용자 질문과 AI 응답에 비식별 결과를 표시하는 작업이었습니다.</p></div>
-                <div><h4>접근</h4><p>코드에 로그를 추가하고 실제 웹을 실행해 개발자 도구로 요청·응답 흐름을 추적하며 호출 지점을 찾았습니다. 초기 HTTP 호출을 WebSocket 기반 검사 요청·결과 수신으로 바꾸고, 화면에서는 원본 메시지와 표시용 비식별 결과를 구분해 처리했습니다. 8월에는 응답을 모아 완료 후 검사하던 기존 흐름을 스트리밍 방식으로 전환하며, 응답 버퍼와 문장 분리, asyncio 수신 태스크·Queue를 이용한 결과 전달, SSE 형식 재구성을 구현했습니다.</p></div>
-                <div><h4>표시 흐름</h4>
+                <div><h4>배경</h4><p>오픈소스 LLM 채팅 서비스(Open WebUI)에 사내 개인정보 검사 API를 연결해, 사용자 질문과 AI 응답을 각각 비식별화할 수 있게 하는 작업이었습니다.</p></div>
+                <div><h4>접근</h4><p>오랜만에 쓰는 Python과 처음 접한 Svelte였지만, 코드에 로그를 추가하고 실제 웹을 실행해 개발자 도구로 요청·응답 흐름을 추적하며 호출 지점을 찾았습니다. 초기 HTTP 호출을 WebSocket 기반 검사 요청·결과 수신으로 바꾸고, 질문은 비식별화한 내용으로 모델에 보낼 수 있게 하고, 화면에서는 원본 메시지와 비식별 결과를 구분해 처리했습니다. 8월에는 응답을 모아 완료 후 검사하던 기존 흐름을 스트리밍 방식으로 전환하며, 응답 버퍼와 문장 분리, asyncio 수신 태스크·Queue를 이용한 결과 전달, SSE 형식 재구성을 구현했습니다.</p></div>
+                <div><h4>처리 흐름</h4>
                   <div class="flow">
-                    <div><p class="lane">질문</p><ol><li style="--i:0">사용자 질문</li><li class="arrow" aria-hidden="true">→</li><li style="--i:1">사내 검사 API</li><li class="arrow" aria-hidden="true">→</li><li style="--i:2" class="end">비식별 결과 표시</li></ol></div>
+                    <div><p class="lane">질문</p><ol><li style="--i:0">사용자 질문</li><li class="arrow" aria-hidden="true">→</li><li style="--i:1">사내 검사 API</li><li class="arrow" aria-hidden="true">→</li><li style="--i:2" class="end">비식별 처리</li></ol></div>
                     <div><p class="lane">AI 응답 (후속 스트리밍 처리)</p><ol><li style="--i:0">응답 버퍼·문장 분리</li><li class="arrow" aria-hidden="true">→</li><li style="--i:1">사내 검사 API</li><li class="arrow" aria-hidden="true">→</li><li style="--i:2">Queue로 결과 전달</li><li class="arrow" aria-hidden="true">→</li><li style="--i:3" class="end">SSE 형식으로 비식별 결과 표시</li></ol></div>
-                    <p class="note">흐름 설명용 그림입니다. 화면 표시 기준이며, 모델에 전달되는 원문의 처리 여부를 나타내지 않습니다.</p>
+                    <p class="note">흐름을 단순화한 그림입니다.</p>
                   </div>
                 </div>
-                <div><h4>검증</h4><p>개인정보가 포함된 질문을 실제로 입력해, 질문과 AI 응답 양쪽에 비식별 결과가 표시되는 것을 화면에서 확인했습니다. 이 확인은 화면 표시 기준이며, 모델에 전달되는 원문이나 저장 데이터의 처리 검증과는 별개입니다.</p></div>
-                <div><h4>배운 점</h4><p>오랜만에 쓰는 Python과 처음 접한 Svelte로 된 코드였지만, 로그를 추가하고 실제로 실행하며 흐름을 따라가는 과정에서 디버깅의 중요성을 체감했습니다.</p></div>
+                <div><h4>검증</h4><p>개인정보가 포함된 질문을 실제로 입력해, 질문과 AI 응답 양쪽이 비식별 처리되는 것을 화면에서 확인했습니다.</p></div>
               </div>
             </details>
           </article>
@@ -216,10 +216,10 @@
               <summary>자세히 보기</summary>
               <div class="more">
                 <div><h4>시기</h4><p>2024년 10월부터 담당</p></div>
-                <div><h4>배경</h4><p>팀장의 요청을 계기로 제품 배포 자동화를 맡아, Jenkins 도입부터 진행했습니다.</p></div>
+                <div><h4>배경</h4><p>제품 담당자들이 JAR·WAR를 직접 빌드해 서버에 올리는 방식으로 배포하고 있어, 제품 배포 자동화를 맡아 Jenkins 도입부터 진행했습니다.</p></div>
                 <div><h4>맡은 일과 접근</h4>
                   <ul>
-                    <li>Docker로 Jenkins를 실행하고, 처음 다루는 도구였지만 AI 도구를 활용해 익히며, 담당하던 기존 솔루션부터 차례로 Pipeline과 설정을 직접 구성했습니다.</li>
+                    <li>Docker로 Jenkins를 실행하고, 담당하던 기존 솔루션부터 차례로 Pipeline과 설정을 직접 구성했습니다.</li>
                     <li>다른 제품 담당자들에게 JAR·WAR를 직접 빌드해 올리는 것보다 편리하고 여러 작업을 지원한다는 점을 설명하며 도입을 도왔습니다.</li>
                     <li>Jenkinsfile을 작성해 GitLab에서 관리하고, Jenkins의 SSH 연결을 프로젝트 설정에 적용해 테스트 서버 배포와 환경 설정을 자동화했습니다.</li>
                     <li>이후 빌드 산출물의 서버 전달과 보관 전송을 구성하고, 이후 신규 보안 솔루션에서는 Jenkinsfile의 환경 설정 경로와 브랜치 설정을 수정했습니다. 기존 Nexus 서버를 활용할 수 있도록 Gradle 산출물 게시 설정도 구성했습니다.</li>
@@ -321,9 +321,8 @@
         <h2 data-count="05">그 밖의 경험</h2>
         <div class="others">
           <div class="other"><h3>Windows 앱·스캐너</h3><p>신규 보안 솔루션의 C#/WPF 앱에서 서비스 연결과 시작·종료 처리, 스캔 중단·취소 기능을 다뤘고, Windows 스캐너의 네이티브 빌드·패키징 작업도 수행했습니다.</p></div>
-          <div class="other"><h3>서명·문서·메일 기능</h3><p>QR 인증 기반 업무 서비스에서 서명과 메일 기능의 서버와 화면을 함께 맡아 2025년 11월부터 12월까지 개발했습니다. 서명 입력·검증과 Canvas 좌표 보정, PDF 생성·전달 및 메일 첨부 기능을 구현했습니다.</p></div>
+          <div class="other"><h3>서명·문서·메일 기능</h3><p>QR 인증 기반 업무 서비스에서 서명과 메일 기능의 서버와 화면을 함께 맡아 2025년 11월부터 12월까지 개발했습니다. 서명 입력·검증과 Canvas 좌표 보정, 생성한 PDF를 SMTP로 메일에 첨부해 발송하는 기능을 구현했습니다.</p></div>
           <div class="other"><h3>성능 테스트</h3><p>2024년 8~9월 Postman·JMeter로 개인정보보호 제품의 임계치·성능 테스트를 수행하고, 결과는 JMeter 그래프와 Excel로 시각화했습니다. 또한 AWS에 제품을 설치해 환경별 임계치를 테스트했습니다.</p></div>
-          <div class="other"><h3>고객 현장 기술 지원</h3><p>기존 솔루션 지원 과정에서 엔지니어가 해결하지 못한 문제를 고객 현장에서 조사·해결했습니다.</p></div>
           <div class="other"><h3>국가연구과제 기술 문서</h3><p>국가연구과제의 연구개발계획서에서 단계별 목표, 국내외 기술·시장 현황, 추진 전략, 2차년도 개발 내용과 범위를 작성했습니다. 발표자료와 실증 계획안을 만들고, 협력 기관 작성본을 취합해 분량 조정과 교정을 거쳐 최종 제출했습니다.</p></div>
         </div>
       </div>
